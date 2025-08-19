@@ -1,6 +1,6 @@
 # DaVinci Resolve Scripts Collection
 
-A comprehensive collection of Lua scripts for DaVinci Resolve automation, focusing on sports score processing and timeline management.
+A comprehensive collection of Lua scripts for DaVinci Resolve automation.
 
 ## Project Structure
 
