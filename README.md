@@ -56,3 +56,15 @@ The utils library provides standardized functions for common DaVinci Resolve ope
 ## Usage
 
 Scripts are organized by function and can be run individually or as part of automated workflows. The utility library (`utils.lua`) should be required by other scripts for consistent functionality.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Author
+
+**tynidev** - [nichols.tyler@gmail.com](mailto:nichols.tyler@gmail.com)
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
